@@ -1,0 +1,29 @@
+# Python
+__pycache__/
+*.pyc
+.venv/
+
+# OS
+.DS_Store
+__MACOSX/
+
+# ML / Datasets / Models
+dataset/
+dataset_B/
+assets/
+runs/
+models/
+*.pt
+*.zip
+*.mp4
+*.avi
+*.mov
+*.png
+*.jpg
+*.jpeg
+*.csv
+*.json
+
+# Card packs
+Flat Playing Cards Set/
+Tilesheet/
