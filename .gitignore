@@ -8,12 +8,19 @@ __pycache__/
 __MACOSX/
 
 # ML / Datasets / Models
-dataset/
-dataset_B/
+data/
+dataset*/
 assets/
 runs/
 models/
+captures/
+clean/
+cleaned/
+frames/
+labels/
+yolov8*/     # Logs of future YOLO training runs
 *.pt
+*.onnx
 *.zip
 *.mp4
 *.avi
@@ -27,3 +34,7 @@ models/
 # Card packs
 Flat Playing Cards Set/
 Tilesheet/
+
+# Cache / temp
+tmp/
+cache/
